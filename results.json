@@ -1,0 +1,50 @@
+{
+  "itemBytes": 100,
+  "rows": [
+    {
+      "items": 1024,
+      "listBytes": 102400,
+      "proofHashes": 10,
+      "proofBytes": 320,
+      "buildMs": 16,
+      "verifyMs": 0.167,
+      "ok": true
+    },
+    {
+      "items": 16384,
+      "listBytes": 1638400,
+      "proofHashes": 14,
+      "proofBytes": 448,
+      "buildMs": 110,
+      "verifyMs": 0.045,
+      "ok": true
+    },
+    {
+      "items": 131072,
+      "listBytes": 13107200,
+      "proofHashes": 17,
+      "proofBytes": 544,
+      "buildMs": 937,
+      "verifyMs": 0.092,
+      "ok": true
+    },
+    {
+      "items": 1048576,
+      "listBytes": 104857600,
+      "proofHashes": 20,
+      "proofBytes": 640,
+      "buildMs": 23363,
+      "verifyMs": 0.271,
+      "ok": true
+    }
+  ],
+  "flip": {
+    "target": 777777,
+    "found": {
+      "index": 777777,
+      "hashesCompared": 20
+    },
+    "changedRoot": true,
+    "rebuildMs": 27886
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "merkle-proof",
+  "version": "0.1.0",
+  "description": "Day 8: a Merkle tree. Prove one item is in a huge list with about 20 hashes. No dependencies.",
+  "type": "module",
+  "main": "merkle.js",
+  "scripts": { "test": "node test.js", "simulate": "node simulate.js" },
+  "author": "xskriptx",
+  "license": "MIT"
+}
